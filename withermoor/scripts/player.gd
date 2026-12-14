@@ -242,7 +242,7 @@ func handle_sword(_delta: float) -> bool:
 	return Input.is_action_just_pressed("sword_inputs")
 
 func sword_attack() -> void:
-	print("sword_attack function happened")
+#	print("sword_attack function happened")
 	
 	if sword_scene and sword_scene.get_node("CollisionPolygon2D"):
 		sword_scene.set_rotation_degrees(0.0)
@@ -284,7 +284,7 @@ func sword_attack() -> void:
 		push_error("sword object does not exist")
 
 func sword_finish() -> void:
-	print("sword_finish function happened")
+#	print("sword_finish function happened")
 	if sword_scene and sword_scene.get_node("CollisionPolygon2D"):
 		sword_scene.set_visible(false)
 		sword_scene.get_node("CollisionPolygon2D").set_deferred("disabled", true)
