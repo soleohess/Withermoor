@@ -142,12 +142,14 @@ func take_damage(_damage: float) -> void:
 func handle_walk(_delta: float) -> bool:
 	#Note: should consider the difference between key and physical_key
 	
-	if Input.is_action_pressed("left_inputs") and not Input.is_action_pressed("right_inputs"):
+	if Input.is_key_pressed(KEY_A) and not Input.is_key_pressed(KEY_D):
 		#left
 		direction = -1
-	elif Input.is_action_pressed("right_inputs") and not Input.is_action_pressed("left_inputs"):
+	
+	elif Input.is_key_pressed(KEY_D) and not Input.is_key_pressed(KEY_A):
 		#right
 		direction = 1
+	
 	else:
 		#neither
 		direction = 0
